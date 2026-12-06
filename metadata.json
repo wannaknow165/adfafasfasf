@@ -1,0 +1,6 @@
+{
+  "name": "Boxing Glove Animator",
+  "description": "Dynamic arcade-style 3D boxing glove punch animation with massive energetic visual effects.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
